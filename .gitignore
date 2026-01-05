@@ -1,0 +1,10 @@
+.venv
+georgia_outputs_json
+georgia_summary_json
+test_image
+=0.4.0
+=5.0.0rc0
+model/__pycache__/georgia_inv.cpython-310.pyc
+model/__pycache__/georgia_inv.cpython-312.pyc
+prompt/__pycache__/georgia_prompts.cpython-310.pyc
+prompt/__pycache__/georgia_prompts.cpython-312.pyc
